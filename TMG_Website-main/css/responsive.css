@@ -1,0 +1,51 @@
+
+/* ---------- responsive and home-page additions ---------- */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img,video,iframe{max-width:100%}
+.cta-band{grid-template-columns:1fr auto;align-items:center;gap:28px}
+.welcome-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.video-card video{display:block;width:100%;aspect-ratio:16/9;height:auto;background:#0b1d42;border:1px solid var(--line)}
+.video-note{font-size:.88rem;color:var(--muted);margin:12px 0 0}
+.muted{color:var(--muted)}
+.small{font-size:.85rem;color:var(--muted)}
+.cues{list-style:none;margin:22px 0 0;padding:0;border-top:1px solid var(--line)}
+.cues li{border-bottom:1px solid var(--line)}
+.cue{display:flex;gap:14px;align-items:baseline;width:100%;text-align:left;background:none;border:0;border-left:3px solid transparent;padding:13px 14px 13px 14px;font:inherit;color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s}
+.cue:hover{background:var(--soft)}
+.cue.active{border-left-color:var(--orange);background:#fff4ee;color:var(--navy);font-weight:600}
+.cue .t{flex:none;font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums;min-width:40px}
+.cue:focus-visible{outline:2px solid var(--orange);outline-offset:-2px}
+.btn{cursor:pointer}
+@media (max-width:900px){
+  .welcome-grid{grid-template-columns:1fr;gap:34px}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .band .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .wrap{padding:0 18px}
+  .section{padding:60px 0}
+  .hero{padding:52px 0 56px}
+  h1{font-size:1.85rem}
+  h2{font-size:1.5rem}
+  .btn{display:block;text-align:center;margin:0 0 12px}
+  .band .stat{padding:26px 18px}
+  .facts dl{padding:0 20px 10px}
+  .facts h3{padding:20px 20px 4px}
+  .card{padding:24px}
+  .callout{padding:30px 22px}
+  .util .wrap{justify-content:center;text-align:center;font-size:.8rem}
+  .cue{padding:12px 10px}
+  .filters button{flex:1 1 calc(50% - 8px);text-align:center}
+  .band .stat strong{font-size:1.8rem}
+  .map iframe{height:240px}
+}
+@media (max-width:360px){
+  .band .wrap{grid-template-columns:1fr}
+  .brand img{height:52px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}

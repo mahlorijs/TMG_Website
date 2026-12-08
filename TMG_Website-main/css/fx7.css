@@ -1,0 +1,103 @@
+
+/* ---------- v7: icons, flips, hovers, social ---------- */
+.reveal{transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js-ready .reveal:not(.in){opacity:0;transform:translateY(26px)}
+
+.icon{width:54px;height:54px;border-radius:14px;background:linear-gradient(135deg,#eaf0fa,#fde5d7);display:inline-flex;align-items:center;justify-content:center;color:var(--navy);margin-bottom:18px;transition:transform .5s cubic-bezier(.2,.7,.2,1),background .4s,color .4s,box-shadow .4s}
+.icon svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card:hover .icon{background:var(--navy);color:#fff;transform:translateY(-3px) rotate(-6deg);box-shadow:0 10px 22px rgba(15,42,87,.25)}
+.card-no{display:block;font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--orange);margin:-6px 0 8px}
+
+/* cards */
+.card{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s,border-color .4s}
+.card:hover{box-shadow:0 24px 50px rgba(15,42,87,.14);border-color:#c5d1e5}
+.card.plain{border-top:3px solid var(--navy)}
+.card.plain:hover{border-top-color:var(--orange)}
+.card.tilt{transform-style:preserve-3d;will-change:transform}
+
+/* flip cards */
+.flip{perspective:1100px;min-height:280px;cursor:pointer;outline:none;border-radius:4px}
+.flip-inner{position:relative;width:100%;height:100%;min-height:280px;transition:transform .85s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+@media (hover:hover){.flip:hover .flip-inner{transform:rotateY(180deg)}}
+.flip.is-flipped .flip-inner,.flip:focus-visible .flip-inner{transform:rotateY(180deg)}
+.flip:focus-visible{box-shadow:0 0 0 3px var(--orange)}
+.flip-front,.flip-back{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:4px;padding:30px;display:flex;flex-direction:column;border:1px solid var(--line)}
+.flip-front{background:#fff;border-top:3px solid var(--navy);box-shadow:0 10px 26px rgba(15,42,87,.07)}
+.flip-front h3{font-size:1.15rem;margin:0 0 6px}
+.flip-hint{margin-top:auto;font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.flip-back{transform:rotateY(180deg);background:linear-gradient(155deg,#14306a,#1f4e9a 70%,#2d62b8);color:#fff;border-color:transparent;justify-content:center;overflow:hidden}
+.flip-back::after{content:"";position:absolute;right:-50px;bottom:-50px;width:170px;height:170px;border-radius:50%;border:22px solid rgba(232,100,44,.25)}
+.flip-back h3{color:#fff;position:relative;z-index:1}
+.flip-back p{color:#e3ebf7;margin:0 0 16px;position:relative;z-index:1}
+.flip-back .more{color:#ffd0b8;font-weight:600;font-size:.92rem;position:relative;z-index:1}
+.flip-back .more:hover{text-decoration:underline}
+.steps .flip{min-height:250px}
+.steps .flip-inner{min-height:250px}
+.steps .flip-front,.steps .flip-back{padding:26px}
+.steps .flip-front .icon{width:46px;height:46px;margin-bottom:14px}
+.steps .flip-front .icon svg{width:22px;height:22px}
+.steps div::before{content:none!important}
+.steps .flip{padding:0}
+.steps{gap:0 22px;border-top:0}
+.steps .flip{border-top:0}
+
+/* buttons */
+.btn{position:relative;overflow:hidden;transition:transform .25s,box-shadow .3s,background .25s,color .25s,border-color .25s}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(120deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-20deg);transition:left .7s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(15,42,87,.2)}
+.btn:hover::after{left:130%}
+
+/* navigation */
+nav a{position:relative}
+nav a::after{content:"";position:absolute;left:13px;right:13px;bottom:6px;height:2px;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+nav a:hover::after,nav a.active::after{transform:scaleX(1)}
+nav a.active{border-bottom-color:transparent}
+nav a.cta-nav::after{display:none}
+
+/* chips, tables, timeline, gallery */
+.chip{transition:transform .25s,background .25s,color .25s,border-color .25s;cursor:default}
+.chip:hover{background:var(--navy);color:#fff;border-color:var(--navy);transform:translateY(-2px)}
+tbody tr{transition:background .2s}
+tbody tr:hover td{background:#f3f7fd}
+.milestones div{transition:transform .35s}
+.milestones div:hover{transform:translateY(-6px)}
+.milestones div:hover .y{color:var(--orange)}
+.milestones .y{transition:color .3s}
+.tile figcaption{transform:translateY(100%);transition:transform .4s,opacity .4s;opacity:1}
+.tile:hover figcaption{transform:none}
+.tile .ph{transition:transform .8s}
+.tile:hover .ph{transform:scale(1.05)}
+.tile{transition:transform .4s,box-shadow .4s}
+.tile:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(15,42,87,.16)}
+.filters button{transition:background .25s,color .25s,transform .25s,border-color .25s}
+.filters button:hover{transform:translateY(-2px);border-color:var(--navy)}
+
+/* band counters */
+.band strong{transition:transform .35s}
+.band .stat:hover strong{transform:scale(1.06);transform-origin:left}
+
+/* social icons */
+.social{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.social a{width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.28);color:#fff;transition:transform .3s cubic-bezier(.2,.7,.2,1),background .3s,border-color .3s,color .3s}
+.social a svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.social a:hover{background:var(--orange);border-color:var(--orange);transform:translateY(-4px) rotate(-6deg);text-decoration:none;color:#fff}
+.social a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.social-light a{border-color:var(--line);color:var(--navy)}
+.social-light a:hover{color:#fff;border-color:var(--orange)}
+.follow{margin-top:34px}
+.follow-label{font-weight:700;color:var(--navy);margin:0 0 6px;font-size:.92rem;letter-spacing:.04em}
+
+/* footer and links */
+footer.site a{transition:color .2s}
+footer.site ul li a{display:inline-block;transition:transform .25s,color .25s}
+footer.site ul li a:hover{transform:translateX(4px);color:#ffb38a;text-decoration:none}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+  .flip-inner{transition:none}
+}
+@media (max-width:560px){
+  .flip,.flip-inner{min-height:260px}
+  .icon{width:48px;height:48px}
+}

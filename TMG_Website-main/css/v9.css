@@ -1,0 +1,4 @@
+.partner-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.partner{background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);padding:24px 16px;text-align:center;font-weight:600;color:var(--navy);min-height:90px;display:flex;align-items:center;justify-content:center;transition:transform .3s,border-color .3s,box-shadow .3s}
+.partner:hover{transform:translateY(-4px);border-top-color:var(--orange);box-shadow:0 14px 28px rgba(15,42,87,.1)}
+.gallery .tile img{object-fit:cover}
